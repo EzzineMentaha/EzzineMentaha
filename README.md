@@ -1,4 +1,4 @@
-### Hey, I'm Montahe 👋
+### Hey, I'm Mentahe 👋
 
 AI Automation Specialist based in Tunisia.
 
