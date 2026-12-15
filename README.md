@@ -13,10 +13,6 @@ I build smart automation workflows, LLM-powered bots, and API integrations that 
 
 ---
 
-In progress
-
-Home SOC Lab — Wazuh SIEM, Atomic Red Team attacks mapped to MITRE ATT&CK, alerts routed through n8n into tickets.
-
 ### Featured projects
 
 - 💼 [HubSpot Lead Automation](https://github.com/EzzineMentaha/hubspot-lead-automation) — Lead-to-deal workflow built for 20+ leads/day. n8n + HubSpot API + Google Sheets + Slack. Validates data, creates contacts/deals, logs everything, sends real-time notifications. 150x faster than manual entry.
@@ -27,6 +23,7 @@ Home SOC Lab — Wazuh SIEM, Atomic Red Team attacks mapped to MITRE ATT&CK, ale
 
 ### Networking, Cloud & Security
 
+- 🛡️ [Home SOC Lab ](https://github.com/EzzineMentaha/home-soc-lab) — Wazuh SIEM detecting MITRE ATT&CK techniques, auto-contains SSH brute force via Active Response, tickets alerts into GLPI through n8n, Grafana dashboard for detection latency.
 - 🛡️ [Network Alert Triage](https://github.com/EzzineMentaha/network-alert-triage) — ML detector for network attacks plus an LLM agent that groups detections into alerts and explains them. FastAPI, Streamlit, Docker Compose. Tested on my own VirtualBox lab.
 - ☁️ [OpenStack Private Cloud Lab](https://github.com/EzzineMentaha/openstack-private-cloud-lab) — Single-node private cloud with DevStack (Keystone, Nova, Neutron/OVN, Glance, Horizon). Isolated DB network, router and instance, plus 11 documented troubleshooting fixes.
 - 🔍 [Vulnerability Triage Pipeline](https://github.com/EzzineMentaha/vuln-triage-pipeline) — Python pipeline: nmap scan → XML parser → NVD API CVE lookup → Markdown/JSON report. Tested on Metasploitable2.
