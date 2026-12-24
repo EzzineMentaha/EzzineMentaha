@@ -1,37 +1,34 @@
 ### Hey, I'm Mentaha 👋
 
-AI Automation Specialist based in Tunisia.
+Final-year Network & Systems student at ISI Tunis, and freelance AI automation specialist on Upwork.
 
-I build smart automation workflows, LLM-powered bots, and API integrations that solve real problems in production. Currently freelancing as an **AI Automation Specialist** on Upwork.
-
----
-
-**What I work with**
-
-`n8n` `Groq API` `OpenAI API` `Telegram Bot API` `Make.com` `Brevo`
-`REST APIs` `JavaScript` `Spring Boot` `MySQL` `Linux · Ubuntu` `Python` `OpenStack` 
+I build AI automations, secure networks and cloud systems. Open to a PFE internship, an alternance or freelance projects.
 
 ---
 
-### Featured projects
+#### What I work with
 
-- 💼 [HubSpot Lead Automation](https://github.com/EzzineMentaha/hubspot-lead-automation) — Lead-to-deal workflow built for 20+ leads/day. n8n + HubSpot API + Google Sheets + Slack. Validates data, creates contacts/deals, logs everything, sends real-time notifications. 150x faster than manual entry.
-- 📧 B2B Email Automation *(Client Work)* — AI-powered prospecting system for a Swiss electrician targeting French-speaking architects. n8n + Groq + Brevo + Google Sheets CRM. 100+ contacts, dynamic personalized emails in French.
-- 🤖 [Telegram AI Support Bot](https://github.com/EzzineMentaha/telegram-ai-support-bot) — Built and upgraded a Telegram support bot into a ReAct AI agent using n8n’s Tools Agent node, Groq LLM and Tavily MCP for real-time web search. Conversation memory, smart escalation and Google Sheets logging.
-- 💬 [Home AI Assistant](https://github.com/EzzineMentaha/home-ai-assistant) — Personal Telegram bot with LLM integration, PDF reading, multi-command support, multilingual (EN/FR/AR). Built with n8n + Groq.
-- 🌐 [Portfolio AI](https://github.com/EzzineMentaha/portfolio-ai) — Next.js portfolio with embedded AI assistant powered by Groq. Live at ezzinemontahe.tech.
+`n8n` `Groq API` `Python` `Wazuh` `Suricata` `Docker` `AWS EC2` `OpenStack` `Linux` `FastAPI` `scikit-learn` `JavaScript` `Spring Boot` `MySQL`
 
-### Networking, Cloud & Security
-
-- 🛡️ [Home SOC Lab ](https://github.com/EzzineMentaha/home-soc-lab) — Wazuh SIEM detecting MITRE ATT&CK techniques, auto-contains SSH brute force via Active Response, tickets alerts into GLPI through n8n, Grafana dashboard for detection latency.
-- 🛡️ [Network Alert Triage](https://github.com/EzzineMentaha/network-alert-triage) — ML detector for network attacks plus an LLM agent that groups detections into alerts and explains them. FastAPI, Streamlit, Docker Compose. Tested on my own VirtualBox lab.
-- ☁️ [OpenStack Private Cloud Lab](https://github.com/EzzineMentaha/openstack-private-cloud-lab) — Single-node private cloud with DevStack (Keystone, Nova, Neutron/OVN, Glance, Horizon). Isolated DB network, router and instance, plus 11 documented troubleshooting fixes.
-- 🔍 [Vulnerability Triage Pipeline](https://github.com/EzzineMentaha/vuln-triage-pipeline) — Python pipeline: nmap scan → XML parser → NVD API CVE lookup → Markdown/JSON report. Tested on Metasploitable2.
-- 🎓 [Exam Monitoring System](https://github.com/EzzineMentaha/exam-monitor-system) — FastAPI + WebSocket backend, C# WinForms client, PostgreSQL and a live HTML/JS dashboard.
 ---
 
-**Find me**
+### Networks, cloud and security
 
-[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01be288743c2f0f1e9)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)]( https://www.linkedin.com/in/mentaha-ezzine-baa6b1297/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://ezzinemontahe.tech)
+- [Home SOC Lab](https://github.com/EzzineMentaha/home-soc-lab): Wazuh detects simulated attacks (6 MITRE ATT&CK techniques), blocks SSH brute force and opens GLPI tickets through n8n.
+- [Network Alert Triage](https://github.com/EzzineMentaha/network-alert-triage): ML attack detector that caught 1000 of the 1001 flows of a scan it had never seen. An LLM agent explains each alert.
+- [OpenStack Private Cloud Lab](https://github.com/EzzineMentaha/openstack-private-cloud-lab): single-node DevStack cloud with 11 documented fixes.
+- [Vulnerability Triage Pipeline](https://github.com/EzzineMentaha/vuln-triage-pipeline): nmap scan, NVD CVE lookup, Markdown and JSON report.
+
+### AI automation
+
+- **B2B Email Automation** (client work): prospecting system for a Swiss client with n8n, Groq, Brevo and a Google Sheets CRM. 104 contacts.
+- [Telegram AI Support Bot](https://github.com/EzzineMentaha/telegram-ai-support-bot): ReAct agent with memory, web search and escalation to a human.
+- [HubSpot Lead Automation](https://github.com/EzzineMentaha/hubspot-lead-automation): portfolio project, lead to CRM to Slack, tested end to end.
+- [Home AI Assistant](https://github.com/EzzineMentaha/home-ai-assistant): Telegram bot that reads PDFs, in English, French and Arabic.
+
+### Software
+
+- [Portfolio AI](https://github.com/EzzineMentaha/portfolio-ai): my site, built with Next.js, with an AI assistant. Live at [ezzinemontahe.tech](https://ezzinemontahe.tech).
+- [Exam Monitoring System](https://github.com/EzzineMentaha/exam-monitor-system): team project. I built the instructor dashboard (HTML, CSS, JavaScript, WebSocket, JWT).
+
+---
